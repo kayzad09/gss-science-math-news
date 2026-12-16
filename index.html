@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GSS Science &amp; Math News — Archive</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <img class="hero-img" src="assets/hero-banner.webp" alt="Math, science and electronics banner with green pine trees for Greenwood">
+  <div class="hero-overlay">
+    <h1>GSS Science &amp; Math News</h1>
+    <p>Your monthly dose of discovery, innovation, and curiosity.</p>
+    <div class="hero-row">
+      <div class="badge" aria-label="Greenwood Secondary School">
+        <img src="assets/greenwood-wolves-logo.webp" alt="Greenwood Wolves logo, EST. 1974" width="72" height="58">
+        <div><strong>Greenwood Wolves</strong><span>Greenwood Secondary School • EST. 1974</span></div>
+      </div>
+      <div class="teacher">
+        <img src="assets/teacher-yuk.webp" alt="Illustrated portrait of Ms. Annie Yuk">
+        <div>
+          <strong>Ms. Annie Yuk</strong>
+          <span>Math teacher, Greenwood Secondary School</span>
+          <span class="note">Illustrated portrait, not a photo</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="articleView" class="article-view" hidden></section>
+
+  <section class="recent">
+    <h2>Recent issues — latest 4</h2>
+    <p class="recent-sub">Tap a cover to read the full PDF, or tap an article below to read that article alone.</p>
+    <div id="recentGrid" class="recent-grid"></div>
+  </section>
+
+  <section class="search-box">
+    <input type="search" id="q" placeholder="Search title, author, keyword… e.g. Riemann, prime, digestive" aria-label="Search">
+    <div class="filters">
+      <select id="authorFilter" aria-label="Filter by author"><option value="">All authors</option></select>
+      <select id="issueFilter" aria-label="Filter by issue"><option value="">All issues</option></select>
+      <button id="clearBtn" type="button">Clear</button>
+    </div>
+    <p id="count"></p>
+  </section>
+
+
+
+  <section id="results"></section>
+
+  <section class="school">
+    <a href="https://schoolweb.tdsb.on.ca/greenwoodss" target="_blank" rel="noopener"><img src="assets/greenwood-school.webp" alt="Greenwood Secondary School building, 800 Greenwood Ave"></a>
+    <div>
+      <h2><a href="https://schoolweb.tdsb.on.ca/greenwoodss" target="_blank" rel="noopener">Greenwood Secondary School</a></h2>
+      <p>800 Greenwood Ave, Toronto • Home of the Greenwood Wolves, EST. 1974</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>GSS Science &amp; Math News — Greenwood Secondary School — by Kayzad Ramezani Farkhani</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
