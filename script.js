@@ -55,15 +55,6 @@ function renderRecent() {
       </div>
     </a>`;
   });
-  // Placeholder card so the grid invites the next issues, not a fake issue
-  html += `<div class="issue-card add-card">
-      <div class="add-cover">+ Add issue</div>
-      <div class="issue-card-body">
-        <strong>Next issue?</strong>
-        <span>Send the PDF and its cover is made from page 1 automatically.</span>
-        <span class="card-meta">Add it in data.json</span>
-      </div>
-    </div>`;
   box.innerHTML = html;
 }
 
