@@ -119,30 +119,74 @@ def main():
         png.rename(cover_path.with_suffix(".png"))
         cover_name = cover_path.with_suffix(".png").name
 
-    # Draft articles: split on "by <Name>" lines, a common pattern in this newsletter.
-    # This is a draft only. Check titles/authors/keywords by hand.
-    parts = re.split(r"\nby\s+([A-Z][A-Za-z .'-]+)\n", "\n" + text + "\n")
+    # Draft articles: title line, then "by <Name>", then body.
+    lines_all = [l.strip() for l in text.splitlines()]
+    by_idx = []
+    for idx, line in enumerate(lines_all):
+        m = re.match(r"^by\s+([A-Z][A-Za-z .'-]{1,60})$", line)
+        if m:
+            by_idx.append((idx, m.group(1).strip()))
     articles = []
-    if len(parts) >= 3:
-        for i in range(1, len(parts), 2):
-            author = parts[i].strip()
-            body = parts[i+1].strip() if i+1 < len(parts) else ""
-            lines = [l.strip() for l in body.splitlines() if l.strip()]
-            title = lines[0] if lines else "Untitled article — PLEASE FIX"
-            body_text = "\n".join(lines[1:])[:4000] if len(lines) > 1 else body[:4000]
-            words = re.findall(r"[A-Za-z]{4,}", body_text.lower())
-            from collections import Counter
-            stop = set("this that with from have been will about their which after their".split())
-            keywords = [w for w, _ in Counter(w for w in words if w not in stop).most_common(6)]
-            thumb = ""  # no fake generic image; add the real article image by hand if there is one
-            clean = " ".join(body_text.split())
-            summary = clean[:200].rsplit(" ", 1)[0] + "..." if len(clean) > 200 else clean
-            articles.append({"title": title, "author": author, "keywords": keywords, "summary": summary, "text": body_text, "thumb": thumb})
+    header_words = ("GSS Science", "Issue ", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
+    for n, (idx, author) in enumerate(by_idx):
+        # Title is the nearest non-empty line above "by ...", skipping issue header
+        title = "Untitled article"
+        for j in range(idx - 1, -1, -1):
+            cand = lines_all[j].strip()
+            if not cand:
+                continue
+            if any(cand.startswith(h) for h in header_words) and len(cand) < 40:
+                continue
+            title = cand
+            title_idx = j
+            break
+        # Body is after the by-line, until the next article title
+        if n + 1 < len(by_idx):
+            next_by = by_idx[n + 1][0]
+            # next title is line above next by-line
+            end = next_by - 1
+            while end > idx and not lines_all[end].strip():
+                end -= 1
+            body_lines = lines_all[idx + 1:end]
+        else:
+            body_lines = lines_all[idx + 1:]
+        body_lines = [l for l in body_lines if l.strip()]
+        body_text = "\n".join(body_lines)[:4000]
+        words = re.findall(r"[A-Za-z]{4,}", (title + " " + body_text).lower())
+        from collections import Counter
+        stop = set("this that with from have been will about their which after".split())
+        keywords = [w for w, _ in Counter(w for w in words if w not in stop).most_common(6)]
+        clean = " ".join(body_text.split())
+        summary = clean[:200].rsplit(" ", 1)[0] + "..." if len(clean) > 200 else clean
+        articles.append({"title": title, "author": author, "keywords": keywords, "summary": summary, "text": body_text, "thumb": ""})
+    # Extract real article images from the PDF, in order, no fake images
+    try:
+        import tempfile, glob
+        with tempfile.TemporaryDirectory() as td:
+            subprocess.run(["pdfimages", "-png", "-j", str(pdf), f"{td}/img"], capture_output=True)
+            imgs = []
+            for f in sorted(glob.glob(f"{td}/img-*")):
+                fp = Path(f)
+                if fp.stat().st_size > 8000:
+                    imgs.append(fp)
+            from PIL import Image
+            for n, img_path in enumerate(imgs[:len(articles)]):
+                try:
+                    im = Image.open(img_path).convert("RGB")
+                    if im.width < 120 or im.height < 80:
+                        continue
+                    im.thumbnail((500, 500))
+                    thumb_name = f"article-{args.issue.replace('.', '-')}-{n+1}.webp"
+                    im.save(base / "assets" / thumb_name, "WEBP", quality=85)
+                    articles[n]["thumb"] = f"assets/{thumb_name}"
+                    print(f"Article image {n+1}: assets/{thumb_name}")
+                except Exception as e:
+                    print(f"Could not use image {img_path}: {e}")
+    except Exception as e:
+        print(f"Image extraction skipped: {e}")
     if not articles:
-        # Fallback: PDF columns mix together, so a clean split is unreliable.
-        # Keep the whole text searchable, and pull out author names + frequent words as keywords.
         authors_found = []
-        for m in re.finditer(r"by\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+){1,2})", text):
+        for m in re.finditer(r"by\s+([A-Z][A-Za-z]+(?:\s+[A-Z][A-Za-z]+){0,2})", text):
             name = m.group(1).strip()
             if name not in authors_found and name not in ("GSS Science",):
                 authors_found.append(name)
