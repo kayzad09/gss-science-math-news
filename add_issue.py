@@ -32,11 +32,34 @@ def run(cmd):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("pdf")
+    ap.add_argument("pdf", nargs="?", default="")
+    ap.add_argument("--scan", action="store_true", help="Scan issues/*.pdf and add any issue not yet in data.json (used by GitHub Actions)")
     ap.add_argument("--issue", default="", help="e.g. 1.5 — auto-detected from the PDF if omitted")
     ap.add_argument("--title", default="", help="e.g. January 2027 — auto-detected from the PDF if omitted")
     ap.add_argument("--date", default="", help="YYYY-MM, e.g. 2027-01. Defaults from title if it contains a month/year.")
     args = ap.parse_args()
+
+    if args.scan:
+        import json as _json
+        base_dir = Path(__file__).parent
+        data = _json.loads((base_dir / "data.json").read_text())
+        known_pdfs = {i.get("pdf", "") for i in data["issues"]}
+        added = 0
+        for pdf_file in sorted((base_dir / "issues").glob("*.pdf")):
+            rel = f"issues/{pdf_file.name}"
+            if rel in known_pdfs:
+                print(f"Skip already known: {rel}")
+                continue
+            print(f"New PDF found: {rel}")
+            r = subprocess.run([sys.executable, str(Path(__file__)), rel], cwd=str(base_dir))
+            if r.returncode == 0:
+                added += 1
+            else:
+                print(f"Could not add {rel} (maybe issue already exists), skipping")
+        print(f"Scan done. Added {added} new issue(s).")
+        return
+    if not args.pdf:
+        ap.error("pdf is required unless --scan is used")
 
     pdf = Path(args.pdf)
     if not pdf.exists():
