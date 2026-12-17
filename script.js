@@ -97,7 +97,11 @@ function render() {
   });
 
   box.innerHTML = html || '<p>No results. Try another keyword, author or issue.</p>';
-  document.getElementById('count').textContent = total ? total + ' article(s) found' : '';
+  const countEl = document.getElementById('count');
+  countEl.textContent = total ? '🔎 ' + total + ' article(s) found' : '🔎 No articles found';
+  countEl.classList.remove('count-flash');
+  void countEl.offsetWidth;
+  countEl.classList.add('count-flash');
 }
 
 function escapeHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}

@@ -82,3 +82,23 @@ footer{text-align:center;color:#5a6b80;padding:20px;font-size:14px}
 .school h2{font-size:18px}
 .school{margin-bottom:20px}
 .school a{color:#0f2a44}
+
+#count{display:inline-block;margin:14px 0 4px;padding:10px 18px;font-size:22px;font-weight:800;color:#0b3d1e;background:#d9f99d;border:2px solid #65a30d;border-radius:999px;box-shadow:0 2px 10px rgba(101,163,13,.35)}
+#count:empty{display:none}
+@keyframes countFlash{0%{transform:scale(1);background:#fef08a}50%{transform:scale(1.08);background:#fde047}100%{transform:scale(1);background:#d9f99d}}
+.count-flash{animation:countFlash .7s ease}
+@media (prefers-reduced-motion: reduce){.count-flash{animation:none}}
+
+/* Search section: dignified dark green, separated from the page */
+.search-box{background:linear-gradient(180deg,#16324f,#0b2138);border:1px solid #0b2138;border-top:4px solid #c9a86a;border-radius:16px;padding:20px;box-shadow:0 10px 28px rgba(11,33,56,.35);color:#f3f7f4}
+.search-box #q{background:#fff;color:#14201a;border:2px solid #c9a86a}
+.search-box .filters select,.search-box .filters button{background:#f7f5ee;color:#14201a;border:1px solid #c9a86a}
+.search-box .filters button{font-weight:700}
+.search-box #q:focus,.search-box .filters select:focus,.search-box .filters button:focus{outline:3px solid rgba(201,168,106,.55);outline-offset:2px}
+
+/* Hero title: larger, dignified serif, readable over the banner art */
+.hero-img{height:260px}
+.hero-overlay{background:linear-gradient(180deg,rgba(11,33,56,.45),rgba(11,33,56,.92))}
+.hero-overlay h1{font-family:"Playfair Display","Times New Roman",Times,Georgia,serif;font-size:clamp(34px,5.6vw,54px);font-weight:700;letter-spacing:.5px;line-height:1.05;margin:6px 0 6px;padding:10px 26px;background:rgba(8,24,42,.62);border:1px solid rgba(201,168,106,.65);border-radius:14px;text-shadow:0 3px 14px rgba(0,0,0,.65);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.hero-overlay p{font-family:Georgia,"Times New Roman",serif;font-size:17px;font-style:italic;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+@media(max-width:640px){.hero-img{height:560px}.hero-overlay h1{font-size:40px;padding:10px 16px}}
