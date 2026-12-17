@@ -1,7 +1,7 @@
 let DATA = { issues: [] };
 
 async function load() {
-  const res = await fetch('data.json');
+  const res = await fetch('data.json?v=' + Date.now(), {cache: 'no-store'});
   DATA = await res.json();
   buildFilters();
   renderRecent();
