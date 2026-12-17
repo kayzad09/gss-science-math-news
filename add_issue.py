@@ -111,8 +111,7 @@ def main():
             from collections import Counter
             stop = set("this that with from have been will about their which after their".split())
             keywords = [w for w, _ in Counter(w for w in words if w not in stop).most_common(6)]
-            math_words = ("math", "equation", "puzzle", "infinity", "number", "algebra", "geometry", "calculus")
-            thumb = "assets/math-theme.webp" if any(w in title.lower() for w in math_words) else "assets/science-electronics.webp"
+            thumb = ""  # no fake generic image; add the real article image by hand if there is one
             clean = " ".join(body_text.split())
             summary = clean[:200].rsplit(" ", 1)[0] + "..." if len(clean) > 200 else clean
             articles.append({"title": title, "author": author, "keywords": keywords, "summary": summary, "text": body_text, "thumb": thumb})
@@ -128,7 +127,7 @@ def main():
         from collections import Counter
         stop = set("about after again being could first great other should through under until while would years".split())
         top = [w for w, _ in Counter(w for w in words if w not in stop).most_common(8)]
-        articles = [{"title": "Full issue text — PLEASE SPLIT INTO ARTICLES", "author": "GSS Science & Math News", "keywords": authors_found + top, "summary": "Draft from PDF text. Split into articles in data.json. Detected authors: " + ", ".join(authors_found), "text": text[:8000], "thumb": "assets/science-electronics.webp"}]
+        articles = [{"title": "Full issue text — PLEASE SPLIT INTO ARTICLES", "author": "GSS Science & Math News", "keywords": authors_found + top, "summary": "Draft from PDF text. Split into articles in data.json. Detected authors: " + ", ".join(authors_found), "text": text[:8000], "thumb": ""}]
         print("Detected authors:", ", ".join(authors_found) or "(none)")
 
     entry = {

@@ -20,7 +20,7 @@ async function load() {
 function buildFilters() {
   const authors = new Set();
   const issues = new Set();
-  DATA.issues.forEach(iss => {
+  [...DATA.issues].sort((a,b) => b.date.localeCompare(a.date)).forEach(iss => {
     issues.add(iss.id + ' — ' + iss.title);
     iss.articles.forEach(a => authors.add(a.author));
   });

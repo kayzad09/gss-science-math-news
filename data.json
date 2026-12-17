@@ -1,118 +1,96 @@
 {
   "issues": [
     {
-      "id": "1.2",
-      "issueNumber": "1.2",
-      "title": "October 2026",
-      "year": 2026,
-      "month": "October",
-      "date": "2026-10",
-      "pdf": "issues/october-2026-issue-1-2.pdf",
-      "cover": "assets/cover-1-2.webp",
       "articles": [
         {
-          "title": "STEM in the News: The real-life zombie fungus, Ophiocordyceps",
-          "author": "GSS Science & Math News",
-          "keywords": [
-            "zombie fungus",
-            "Ophiocordyceps",
-            "ants",
-            "rainforest",
-            "brain signals",
-            "medicine"
-          ],
-          "summary": "Scientists studying tropical rainforests discovered a spooky fungus called Ophiocordyceps. It infects rainforest ants and takes over their minds, forcing the ant to climb up a plant stem and lock its jaws onto a leaf. Then a tiny mushroom stalk grows out of the ant's head to release spores and infect more ants.",
-          "text": "Have you ever heard of a real-life zombie control in nature? Scientists studying tropical rainforests discovered a spooky fungus called Ophiocordyceps. It infects rainforest ants and takes over their minds! The fungus forces the ant to climb up a plant stem, lock its jaws onto a leaf, and stay there. Then, a tiny mushroom stalk grows out of the ant's head to release spores and infect more ants. Scientists are studying this eerie fungus to learn how brain signals work and to discover new medicine! Did you know? For every 1 ant you see on the forest floor, there are thousands of unseen spores floating in the air.",
-          "thumb": "assets/science-electronics.webp"
-        },
-        {
-          "title": "STEM Career: Forensic Scientist",
-          "author": "GSS Science & Math News",
-          "keywords": [
-            "forensic scientist",
-            "chemistry",
-            "biology",
-            "math",
-            "crime scene",
-            "DNA",
-            "fingerprints"
-          ],
-          "summary": "Forensic scientists use chemistry, biology, and math to solve real-world mysteries. They analyze evidence left at crime scenes, like fingerprints, microscopic fibers, or mystery powders, using high-tech laboratory tools.",
-          "text": "Do you love solving mysteries, analyzing clues, and using science to uncover the truth? Forensic scientists use chemistry, biology, and math to solve real-world mysteries! They analyze evidence left at crime scenes, like fingerprints, microscopic fibers, or mystery powders, using high-tech laboratory tools. They extract DNA samples, use chemical solutions that glow under UV light to reveal hidden traces, and perform forensic math to map out evidence. Starting salary: $50,000 to $70,000 per year.",
-          "thumb": "assets/science-electronics.webp"
-        },
-        {
-          "title": "Infinity",
           "author": "Kayzad Ramezani Farkhani",
           "keywords": [
-            "infinity",
-            "Hilbert",
-            "hotel",
             "prime numbers",
-            "thought experiment"
+            "Riemann",
+            "zeta function",
+            "cryptography",
+            "Millennium Problems",
+            "Clay Mathematics Institute"
           ],
-          "summary": "Imagine a hotel with infinitely many rooms, all full, and a new guest arrives. The manager moves guest 1 to room 2, guest 2 to room 3, and so on, and room 1 becomes free.",
-          "text": "Imagine a hotel with infinitely many rooms: room 1, room 2, room 3, and so on. One day, every room is full. A new guest arrives and asks for a room. The manager says, 'No problem!' He moves the guests from room 1 to room 2, room 2 to room 3, room 3 to room 4, and so on. Now room 1 is empty, so the new guest can stay there. So an infinite hotel can always make room, even when it is 'full.' If infinitely many new guests arrive, the manager moves guest n to room 2n. Then all odd-numbered rooms become free. The infinite new guests fill those rooms.\n\nThis is not a real hotel. It is a thought experiment by the mathematician David Hilbert. It shows that infinity is not like a normal number. With infinity, 'full' does not always mean 'no more room.' That is why infinity is strange and amazing.",
-          "thumb": "assets/math-theme.webp"
+          "summary": "Prime numbers, Bernhard Riemann's 1859 guess, the critical line 0.5, and why proving it matters for cryptography.",
+          "title": "STEM in the news: The 167-year-old math mystery, the Riemann Hypothesis is finally solved",
+          "text": "Do you recognize these numbers? 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71... They are prime numbers. A prime number is a number greater than 1 that can only be divided by 1 and itself. For example, 7 can only be divided by 1 and 7, so 7 is prime. But 8 can be divided by 1, 2, 4, and 8, so 8 is not prime.\n\nNow here is the mystery: How are prime numbers spread out among all the other numbers? At first, they look completely random. But mathematicians suspect there is a hidden pattern behind all the randomness!\n\nEnter a German mathematician, named Bernhard Riemann, the Number Detective! In 1859, Bernhard Riemann made a bold guess. He took a math tool called the Riemann zeta function and used it to investigate the secret of prime numbers. His guess was this: If we plot the special points from his function on a map, they all line up on one straight line. This line is called the 'critical line,' and its value is 0.5. If Riemann was right, we can map out how prime numbers are distributed much more accurately.\n\nFor 167 years, this mystery remained unsolved. Until now!\n\nWhy does this matter so much? Prime numbers are not just numbers in a textbook. They are also used in cryptography, which helps keep our passwords and information safe. So far, the Riemann Hypothesis has held true for every number tested. But there is one big problem: prime numbers go on forever. Having computers check billions of numbers is not enough. In mathematics, 'it has worked so far' is not a proof, we have to prove it works for infinity.\n\nToday, AI tools like Claude have helped mathematicians with calculations and new ideas, leading to reports of new attempts to solve this great math mystery. But proposing a solution is not the same as solving the problem. First, experts must check every step and confirm that it is correct.\n\nIs Riemann's formula scary? Do not worry, here it is: zeta(s) = 1/1^s + 1/2^s + 1/3^s + 1/4^s + ... The formula is short. The hard part is proving it correct.\n\nThis is a One-Million-Dollar Math Mystery! The Clay Mathematics Institute listed it as one of the seven Millennium Problems, offering a million-dollar prize to anyone who could solve it completely and make math history.",
+          "thumb": "assets/article-riemann.webp"
         },
         {
-          "title": "Milestones in October",
-          "author": "Faisal Ali Janjua",
+          "author": "Nathan Vazquez Garcia",
           "keywords": [
-            "Sputnik",
-            "Marie Curie",
-            "Orionid",
-            "Gregorian calendar",
-            "Galois",
-            "quaternions",
-            "integral symbol",
-            "space week"
+            "broadcast technician",
+            "TV",
+            "studio",
+            "career",
+            "salary"
           ],
-          "summary": "October milestones in science and math: Sputnik 1 on Oct 4, 1957, World Space Week, Marie Curie's Nobel Prize in Chemistry in 1911, the Orionid meteor shower, the Gregorian calendar reform in 1582, Galois, quaternions, and Leibniz's integral symbol.",
-          "text": "October is an important month in science because many scientific discoveries and events are remembered during this month. Oct 4, 1957 - Sputnik 1: The Soviet Union launched Sputnik 1, the first artificial satellite to orbit Earth. Oct 4 to Oct 10 is the World Space Week. Oct 10, 1911 - Nobel Prize: Marie Curie was awarded the Nobel Prize in Chemistry in 1911 for her discovery of radium and polonium. Mid to late October - Orionid meteor shower. Oct 1582 - the Gregorian calendar reform. Oct 15, 1811 - Birth of Galois: Evariste Galois' work transformed algebra. Oct 16, 1843 - Quaternions: Sir William Rowan Hamilton created a new math system called 'quaternions'. Oct 29, 1675 - Integral symbol: Gottfried Wilhelm Leibniz first used the integral symbol, which helped develop modern calculus.",
-          "thumb": "assets/math-theme.webp"
+          "summary": "What a broadcast technician does, how TV shows are recorded and sent home, and the story of Homero Gomez Gonzalez, Guardian of the Monarchs.",
+          "title": "STEM Career: Broadcast Technician — Homero Gomes Gonzalez",
+          "text": "Have you ever wondered how TV shows are recorded and sent to your home? A broadcast technician is a person who works with the equipment used for TV and video. They help set up equipment in a studio or at events. During a show, they may switch between cameras and microphones. They also make sure the sound is clear and the same volume. If something goes wrong, they fix the equipment quickly. Some broadcast technicians also work on live sports events.\n\nPeople in this job study math, science, and technology in school. They also get extra training after school and learn new technology all the time. Many start with internships to learn from experts.\n\nStarting salary: $45,000-$55,000 per year.\n\nHomero Gomez Gonzalez (1970-2020) was a Mexican agricultural engineer and environmental activist known as 'The Guardian of the Monarchs' for his defense of Michoacan's forests, the winter sanctuary of the monarch butterfly. Although he grew up in a logging family, studying agronomy led him to fight illegal deforestation by spearheading the reforestation of hundreds of thousands of trees and promoting ecotourism at the El Rosario sanctuary as an economic alternative for his community. Due to his strong opposition to illegal logging networks and organized crime, he vanished on January 13, 2020, and was found dead sixteen days later in an agricultural well, a crime that remains unsolved and was chronicled in the 2024 Netflix documentary, 'The Guardian of the Monarchs.'",
+          "thumb": "assets/article-broadcast.webp"
         },
         {
-          "title": "Element of the Month: Gold Au",
-          "author": "Shazma Shinzon",
+          "author": "Majd Walid Alhelal",
           "keywords": [
-            "gold",
-            "Au",
-            "periodic table",
-            "transition metal",
-            "cations"
+            "digestive system",
+            "stomach",
+            "small intestine",
+            "large intestine",
+            "esophagus"
           ],
-          "summary": "Gold is a metal found in Group 11 of the periodic table. It is a transition metal, not a non-metal. Gold can form positive ions called cations, with charges of +1 and +3. It has 1 electron in its outermost shell.",
-          "text": "Gold is a metal found in Group 11 of the periodic table, on the right side of the table. It is a transition metal, not a non-metal. Gold can form positive ions called cations, with charges of +1 and +3. It has 1 electron in its outermost shell. Gold is commonly used to make jewellery, coins, and electronic devices.",
-          "thumb": "assets/science-electronics.webp"
+          "summary": "How food travels from mouth to stomach, small intestine and large intestine, and which organ absorbs most nutrients.",
+          "title": "Discover the digestive system",
+          "text": "Have you ever wondered what happens to food after you eat it?\n\nThe digestive system is an important system in the human body. It breaks down food into smaller nutrients that the body can absorb and use for energy, growth and repair.\n\nDigestion starts in the mouth, where teeth break food into smaller pieces. Food then travels through the esophagus to the stomach, where it is broken down more. Next, the small intestine absorbs nutrients, and the large intestine absorbs water. Finally, waste leaves the body.\n\nThe main parts in the digestive system: 1. Mouth, 2. Esophagus, 3. Stomach, 4. Small intestine, 5. Large intestine, 6. Rectum, 7. Anus.\n\nDid you know: The small intestine is about 6 meters long! Science Fact: Your stomach uses hydrochloric acid to help break down food.\n\nThe puzzle: Which organ absorbs most of the nutrients from food? Answer: Small intestine.",
+          "thumb": "assets/article-digestive.webp"
         },
         {
-          "title": "Word of the month: Bioluminescence",
           "author": "GSS Science & Math News",
           "keywords": [
-            "bioluminescence",
             "vocabulary",
-            "glowing",
-            "fireflies",
-            "anglerfish"
+            "experiment",
+            "word of the month"
           ],
-          "summary": "Bioluminescence (noun): The light produced by a chemical reaction inside a living organism, like glowing jack-o'-lantern mushrooms, anglerfish, or fireflies.",
-          "text": "Bioluminescence (noun, 'By-oh-loo-min-ESS-ents'): The light produced by a chemical reaction inside a living organism (like glowing jack-o'-lantern mushrooms, anglerfish, or fireflies). In a sentence: The spooky forest path was lit by the bioluminescence of glowing fungi hanging from the trees.",
-          "thumb": "assets/science-electronics.webp"
+          "summary": "Experiment (noun): a test you do to learn something or find out if something is true.",
+          "title": "Word of the month: Experiment",
+          "text": "Experiment (noun): a test you do to learn something or find out if something is true.",
+          "thumb": ""
         },
         {
-          "title": "The Puzzle: Make each row and column add up to 21",
+          "author": "GSS Science & Math News",
+          "keywords": [
+            "experiment",
+            "challenge",
+            "paper towel",
+            "water"
+          ],
+          "summary": "Test paper towels, cloth towels and reusable towels with the same amount of water and compare.",
+          "title": "STEM Challenge: Which towel soaks up the most water?",
+          "text": "Test paper towels, cloth towels and reusable towels with the same amount of water and compare.",
+          "thumb": "assets/article-towel.webp"
+        },
+        {
           "author": "GSS Science & Math News",
           "keywords": [
             "puzzle",
-            "numbers",
-            "21"
+            "handshake",
+            "combinatorics"
           ],
-          "summary": "Can you fill the empty boxes with numbers to make each row and column add up to 21?",
-          "text": "Can you fill the empty boxes with numbers to make each row and column add up to 21? Decode the answer using 0=space, 1=a, 2=b, 3=c, 4=d.",
-          "thumb": "assets/math-theme.webp"
+          "summary": "7 people show up for a new job, each shakes hands only once with each of the others. How many total handshakes?",
+          "title": "The Puzzle: Handshakes",
+          "text": "7 people show up for a new job, each shakes hands only once with each of the others. How many total handshakes?",
+          "thumb": ""
         }
-      ]
+      ],
+      "cover": "assets/cover-1-4.webp",
+      "date": "2026-12",
+      "id": "1.4",
+      "issueNumber": "1.4",
+      "month": "December",
+      "pdf": "issues/december-2026-issue-1-4.pdf",
+      "title": "December 2026",
+      "year": 2026
     },
     {
       "id": "1.3",
@@ -137,7 +115,7 @@
           ],
           "summary": "A meteorologist is a person who studies weather and the air around Earth. They study the lowest layer of the atmosphere, called the troposphere. Some work on TV, others do research or teach.",
           "text": "Do you watch different kinds of weather? A meteorologist is a person who studies weather and the air around Earth. They study the lowest layer of the atmosphere, called the troposphere. Some meteorologists work on TV and give the weather forecast. Others do research or teach about weather and climate. Many also use computers to help predict the weather. Weather predictions are very important. Many jobs depend on weather, such as farming, fishing, shipping, flying, and insurance. To become a meteorologist, you need to study math, science, geography, and sometimes coding. You also need to go to college and take science and math classes. Starting salary: $45,000 to $65,000 per year.",
-          "thumb": "assets/science-electronics.webp"
+          "thumb": "assets/article-meteorologist.webp"
         },
         {
           "title": "MATCH OF THE CENTURY: Plutonium vs Hydrogen",
@@ -153,7 +131,7 @@
           ],
           "summary": "Left corner: Plutonium, the radioactive heavyweight. Right corner: Hydrogen, the tiny challenger. Fission vs fusion, and the winner is Hydrogen Fusion.",
           "text": "Meet the fighters. Left Corner: Plutonium — The Radioactive Heavyweight! Right Corner: Hydrogen — The Tiny Challenger!\n\nPlutonium (symbol Pu) is a heavy, radioactive metal. One of its famous isotopes, Plutonium-239, was used in the atomic bomb dropped on Nagasaki during World War II. This heavyweight packs a serious punch: its nucleus can split and release enormous amounts of energy!\n\nHydrogen (symbol H) is the lightest element in the universe. Its most common form has just one proton in its nucleus. It may look like an underdog, but don't underestimate this little fighter! When hydrogen nuclei fuse together, they can unleash extraordinary amounts of energy.\n\nFighting Techniques. Plutonium's Secret Weapon: Nuclear Fission. Plutonium's strategy is to split! When its nucleus absorbs a neutron, it can become unstable and break into smaller nuclei, releasing energy and more neutrons. But fission also produces radioactive waste that can remain hazardous for thousands of years.\n\nHydrogen's Ultimate Move: Nuclear Fusion. Hydrogen takes the opposite approach: instead of splitting, its nuclei join together! Under the extreme temperatures and pressures inside the Sun, hydrogen nuclei undergo a series of reactions that ultimately produce helium. The helium produced has slightly less mass than the hydrogen nuclei that formed it. That missing mass is converted into energy, according to Einstein's famous equation: E = mc2. That's the secret behind the Sun's power, and the reason stars can shine for billions of years!\n\nRound 1: Let the Numbers Speak! If 1 gram of Plutonium-239 were completely split through nuclear fission, it would release approximately: 80 BILLION JOULES! If 1 gram of hydrogen were completely fused into helium, it would release approximately: 600 BILLION JOULES! That's roughly 8 times more energy per gram than the complete fission of Plutonium-239! And the Winner is... Hydrogen Fusion!",
-          "thumb": "assets/science-electronics.webp"
+          "thumb": "assets/article-match-century.webp"
         },
         {
           "title": "Exploring York University and TMU",
@@ -167,7 +145,7 @@
           ],
           "summary": "Exploring York University and TMU with friends was an unforgettable experience. At TMU, learning how to control AI using hand gestures, while at York University, a fascinating electromyography activity.",
           "text": "Exploring York University and TMU with my friends was an unforgettable experience, made even better by our amazing student mentors. At TMU, we got a taste of the future by learning how to control AI using hand gestures, while at York University, we were challenged with a fascinating electromyography activity. Between the high-tech sessions, we bonded over delicious pizza, drinks, and sweets. We also met Hobby, a student from Danforth Tech. It was the perfect mix of cutting-edge science, great food, and awesome company, giving us a true taste of university campus life!",
-          "thumb": "assets/science-electronics.webp"
+          "thumb": "assets/article-york-tmu.webp"
         },
         {
           "title": "Word of the month: Equation",
@@ -180,7 +158,7 @@
           ],
           "summary": "Equation (noun): A math sentence that shows two things are the same. It always has an equal sign (=).",
           "text": "Equation (noun, 'Eek-WAY-shun'): An equation is a math sentence that shows two things are the same. It always has an equal sign (=). In a sentence: An equation helps us find the answer in a math problem.",
-          "thumb": "assets/math-theme.webp"
+          "thumb": ""
         },
         {
           "title": "STEM Challenge: The periodic table",
@@ -195,7 +173,7 @@
           ],
           "summary": "Have you ever seen the periodic table? It is a chart of all the elements. Elements are the basic building blocks of everything around us. Oxygen (O), Hydrogen (H), Iron (Fe).",
           "text": "Have you ever seen the periodic table? The periodic table is a chart of all the elements. Elements are the basic building blocks of everything around us. Some elements are: Oxygen (O), Hydrogen (H), Iron (Fe). Each element has a short symbol. The symbol makes it faster to write. Can you spell words using element symbols? Can you spell your name? Try it at chemspeller.com.",
-          "thumb": "assets/science-electronics.webp"
+          "thumb": "assets/article-periodic.webp"
         },
         {
           "title": "Joke of the month: Beak-ers",
@@ -207,7 +185,7 @@
           ],
           "summary": "What do penguins use in science class? Beak-ers.",
           "text": "What do penguins use in science class? Beak-ers.",
-          "thumb": ""
+          "thumb": "assets/article-penguin-joke.webp"
         },
         {
           "title": "3D Cell models in Grade 10 Science",
@@ -220,101 +198,123 @@
           ],
           "summary": "Students learned about plant and animal cells by making 3D models.",
           "text": "Students learned about plant and animals cells by making 3D models.",
-          "thumb": "assets/science-electronics.webp"
+          "thumb": "assets/article-cell-models.webp"
         }
       ]
     },
     {
+      "id": "1.2",
+      "issueNumber": "1.2",
+      "title": "October 2026",
+      "year": 2026,
+      "month": "October",
+      "date": "2026-10",
+      "pdf": "issues/october-2026-issue-1-2.pdf",
+      "cover": "assets/cover-1-2.webp",
       "articles": [
         {
+          "title": "STEM in the News: The real-life zombie fungus, Ophiocordyceps",
+          "author": "GSS Science & Math News",
+          "keywords": [
+            "zombie fungus",
+            "Ophiocordyceps",
+            "ants",
+            "rainforest",
+            "brain signals",
+            "medicine"
+          ],
+          "summary": "Scientists studying tropical rainforests discovered a spooky fungus called Ophiocordyceps. It infects rainforest ants and takes over their minds, forcing the ant to climb up a plant stem and lock its jaws onto a leaf. Then a tiny mushroom stalk grows out of the ant's head to release spores and infect more ants.",
+          "text": "Have you ever heard of a real-life zombie control in nature? Scientists studying tropical rainforests discovered a spooky fungus called Ophiocordyceps. It infects rainforest ants and takes over their minds! The fungus forces the ant to climb up a plant stem, lock its jaws onto a leaf, and stay there. Then, a tiny mushroom stalk grows out of the ant's head to release spores and infect more ants. Scientists are studying this eerie fungus to learn how brain signals work and to discover new medicine! Did you know? For every 1 ant you see on the forest floor, there are thousands of unseen spores floating in the air.",
+          "thumb": "assets/article-zombie-fungus.webp"
+        },
+        {
+          "title": "STEM Career: Forensic Scientist",
+          "author": "GSS Science & Math News",
+          "keywords": [
+            "forensic scientist",
+            "chemistry",
+            "biology",
+            "math",
+            "crime scene",
+            "DNA",
+            "fingerprints"
+          ],
+          "summary": "Forensic scientists use chemistry, biology, and math to solve real-world mysteries. They analyze evidence left at crime scenes, like fingerprints, microscopic fibers, or mystery powders, using high-tech laboratory tools.",
+          "text": "Do you love solving mysteries, analyzing clues, and using science to uncover the truth? Forensic scientists use chemistry, biology, and math to solve real-world mysteries! They analyze evidence left at crime scenes, like fingerprints, microscopic fibers, or mystery powders, using high-tech laboratory tools. They extract DNA samples, use chemical solutions that glow under UV light to reveal hidden traces, and perform forensic math to map out evidence. Starting salary: $50,000 to $70,000 per year.",
+          "thumb": "assets/article-forensic.webp"
+        },
+        {
+          "title": "Infinity",
           "author": "Kayzad Ramezani Farkhani",
           "keywords": [
+            "infinity",
+            "Hilbert",
+            "hotel",
             "prime numbers",
-            "Riemann",
-            "zeta function",
-            "cryptography",
-            "Millennium Problems",
-            "Clay Mathematics Institute"
+            "thought experiment"
           ],
-          "summary": "Prime numbers, Bernhard Riemann's 1859 guess, the critical line 0.5, and why proving it matters for cryptography.",
-          "title": "STEM in the news: The 167-year-old math mystery, the Riemann Hypothesis is finally solved",
-          "text": "Do you recognize these numbers? 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71... They are prime numbers. A prime number is a number greater than 1 that can only be divided by 1 and itself. For example, 7 can only be divided by 1 and 7, so 7 is prime. But 8 can be divided by 1, 2, 4, and 8, so 8 is not prime.\n\nNow here is the mystery: How are prime numbers spread out among all the other numbers? At first, they look completely random. But mathematicians suspect there is a hidden pattern behind all the randomness!\n\nEnter a German mathematician, named Bernhard Riemann, the Number Detective! In 1859, Bernhard Riemann made a bold guess. He took a math tool called the Riemann zeta function and used it to investigate the secret of prime numbers. His guess was this: If we plot the special points from his function on a map, they all line up on one straight line. This line is called the 'critical line,' and its value is 0.5. If Riemann was right, we can map out how prime numbers are distributed much more accurately.\n\nFor 167 years, this mystery remained unsolved. Until now!\n\nWhy does this matter so much? Prime numbers are not just numbers in a textbook. They are also used in cryptography, which helps keep our passwords and information safe. So far, the Riemann Hypothesis has held true for every number tested. But there is one big problem: prime numbers go on forever. Having computers check billions of numbers is not enough. In mathematics, 'it has worked so far' is not a proof, we have to prove it works for infinity.\n\nToday, AI tools like Claude have helped mathematicians with calculations and new ideas, leading to reports of new attempts to solve this great math mystery. But proposing a solution is not the same as solving the problem. First, experts must check every step and confirm that it is correct.\n\nIs Riemann's formula scary? Do not worry, here it is: zeta(s) = 1/1^s + 1/2^s + 1/3^s + 1/4^s + ... The formula is short. The hard part is proving it correct.\n\nThis is a One-Million-Dollar Math Mystery! The Clay Mathematics Institute listed it as one of the seven Millennium Problems, offering a million-dollar prize to anyone who could solve it completely and make math history.",
-          "thumb": "assets/math-theme.webp"
+          "summary": "Imagine a hotel with infinitely many rooms, all full, and a new guest arrives. The manager moves guest 1 to room 2, guest 2 to room 3, and so on, and room 1 becomes free.",
+          "text": "Imagine a hotel with infinitely many rooms: room 1, room 2, room 3, and so on. One day, every room is full. A new guest arrives and asks for a room. The manager says, 'No problem!' He moves the guests from room 1 to room 2, room 2 to room 3, room 3 to room 4, and so on. Now room 1 is empty, so the new guest can stay there. So an infinite hotel can always make room, even when it is 'full.' If infinitely many new guests arrive, the manager moves guest n to room 2n. Then all odd-numbered rooms become free. The infinite new guests fill those rooms.\n\nThis is not a real hotel. It is a thought experiment by the mathematician David Hilbert. It shows that infinity is not like a normal number. With infinity, 'full' does not always mean 'no more room.' That is why infinity is strange and amazing.",
+          "thumb": "assets/article-infinity.webp"
         },
         {
-          "author": "Nathan Vazquez Garcia",
+          "title": "Milestones in October",
+          "author": "Faisal Ali Janjua",
           "keywords": [
-            "broadcast technician",
-            "TV",
-            "studio",
-            "career",
-            "salary"
+            "Sputnik",
+            "Marie Curie",
+            "Orionid",
+            "Gregorian calendar",
+            "Galois",
+            "quaternions",
+            "integral symbol",
+            "space week"
           ],
-          "summary": "What a broadcast technician does, how TV shows are recorded and sent home, and the story of Homero Gomez Gonzalez, Guardian of the Monarchs.",
-          "title": "STEM Career: Broadcast Technician — Homero Gomes Gonzalez",
-          "text": "Have you ever wondered how TV shows are recorded and sent to your home? A broadcast technician is a person who works with the equipment used for TV and video. They help set up equipment in a studio or at events. During a show, they may switch between cameras and microphones. They also make sure the sound is clear and the same volume. If something goes wrong, they fix the equipment quickly. Some broadcast technicians also work on live sports events.\n\nPeople in this job study math, science, and technology in school. They also get extra training after school and learn new technology all the time. Many start with internships to learn from experts.\n\nStarting salary: $45,000-$55,000 per year.\n\nHomero Gomez Gonzalez (1970-2020) was a Mexican agricultural engineer and environmental activist known as 'The Guardian of the Monarchs' for his defense of Michoacan's forests, the winter sanctuary of the monarch butterfly. Although he grew up in a logging family, studying agronomy led him to fight illegal deforestation by spearheading the reforestation of hundreds of thousands of trees and promoting ecotourism at the El Rosario sanctuary as an economic alternative for his community. Due to his strong opposition to illegal logging networks and organized crime, he vanished on January 13, 2020, and was found dead sixteen days later in an agricultural well, a crime that remains unsolved and was chronicled in the 2024 Netflix documentary, 'The Guardian of the Monarchs.'",
-          "thumb": "assets/science-electronics.webp"
+          "summary": "October milestones in science and math: Sputnik 1 on Oct 4, 1957, World Space Week, Marie Curie's Nobel Prize in Chemistry in 1911, the Orionid meteor shower, the Gregorian calendar reform in 1582, Galois, quaternions, and Leibniz's integral symbol.",
+          "text": "October is an important month in science because many scientific discoveries and events are remembered during this month. Oct 4, 1957 - Sputnik 1: The Soviet Union launched Sputnik 1, the first artificial satellite to orbit Earth. Oct 4 to Oct 10 is the World Space Week. Oct 10, 1911 - Nobel Prize: Marie Curie was awarded the Nobel Prize in Chemistry in 1911 for her discovery of radium and polonium. Mid to late October - Orionid meteor shower. Oct 1582 - the Gregorian calendar reform. Oct 15, 1811 - Birth of Galois: Evariste Galois' work transformed algebra. Oct 16, 1843 - Quaternions: Sir William Rowan Hamilton created a new math system called 'quaternions'. Oct 29, 1675 - Integral symbol: Gottfried Wilhelm Leibniz first used the integral symbol, which helped develop modern calculus.",
+          "thumb": "assets/article-milestones-oct.webp"
         },
         {
-          "author": "Majd Walid Alhelal",
+          "title": "Element of the Month: Gold Au",
+          "author": "Shazma Shinzon",
           "keywords": [
-            "digestive system",
-            "stomach",
-            "small intestine",
-            "large intestine",
-            "esophagus"
+            "gold",
+            "Au",
+            "periodic table",
+            "transition metal",
+            "cations"
           ],
-          "summary": "How food travels from mouth to stomach, small intestine and large intestine, and which organ absorbs most nutrients.",
-          "title": "Discover the digestive system",
-          "text": "Have you ever wondered what happens to food after you eat it?\n\nThe digestive system is an important system in the human body. It breaks down food into smaller nutrients that the body can absorb and use for energy, growth and repair.\n\nDigestion starts in the mouth, where teeth break food into smaller pieces. Food then travels through the esophagus to the stomach, where it is broken down more. Next, the small intestine absorbs nutrients, and the large intestine absorbs water. Finally, waste leaves the body.\n\nThe main parts in the digestive system: 1. Mouth, 2. Esophagus, 3. Stomach, 4. Small intestine, 5. Large intestine, 6. Rectum, 7. Anus.\n\nDid you know: The small intestine is about 6 meters long! Science Fact: Your stomach uses hydrochloric acid to help break down food.\n\nThe puzzle: Which organ absorbs most of the nutrients from food? Answer: Small intestine.",
-          "thumb": "assets/science-electronics.webp"
+          "summary": "Gold is a metal found in Group 11 of the periodic table. It is a transition metal, not a non-metal. Gold can form positive ions called cations, with charges of +1 and +3. It has 1 electron in its outermost shell.",
+          "text": "Gold is a metal found in Group 11 of the periodic table, on the right side of the table. It is a transition metal, not a non-metal. Gold can form positive ions called cations, with charges of +1 and +3. It has 1 electron in its outermost shell. Gold is commonly used to make jewellery, coins, and electronic devices.",
+          "thumb": "assets/article-gold.webp"
         },
         {
+          "title": "Word of the month: Bioluminescence",
           "author": "GSS Science & Math News",
           "keywords": [
+            "bioluminescence",
             "vocabulary",
-            "experiment",
-            "word of the month"
+            "glowing",
+            "fireflies",
+            "anglerfish"
           ],
-          "summary": "Experiment (noun): a test you do to learn something or find out if something is true.",
-          "title": "Word of the month: Experiment",
-          "text": "Experiment (noun): a test you do to learn something or find out if something is true.",
-          "thumb": "assets/math-theme.webp"
+          "summary": "Bioluminescence (noun): The light produced by a chemical reaction inside a living organism, like glowing jack-o'-lantern mushrooms, anglerfish, or fireflies.",
+          "text": "Bioluminescence (noun, 'By-oh-loo-min-ESS-ents'): The light produced by a chemical reaction inside a living organism (like glowing jack-o'-lantern mushrooms, anglerfish, or fireflies). In a sentence: The spooky forest path was lit by the bioluminescence of glowing fungi hanging from the trees.",
+          "thumb": "assets/article-bioluminescence.webp"
         },
         {
-          "author": "GSS Science & Math News",
-          "keywords": [
-            "experiment",
-            "challenge",
-            "paper towel",
-            "water"
-          ],
-          "summary": "Test paper towels, cloth towels and reusable towels with the same amount of water and compare.",
-          "title": "STEM Challenge: Which towel soaks up the most water?",
-          "text": "Test paper towels, cloth towels and reusable towels with the same amount of water and compare.",
-          "thumb": "assets/science-electronics.webp"
-        },
-        {
+          "title": "The Puzzle: Make each row and column add up to 21",
           "author": "GSS Science & Math News",
           "keywords": [
             "puzzle",
-            "handshake",
-            "combinatorics"
+            "numbers",
+            "21"
           ],
-          "summary": "7 people show up for a new job, each shakes hands only once with each of the others. How many total handshakes?",
-          "title": "The Puzzle: Handshakes",
-          "text": "7 people show up for a new job, each shakes hands only once with each of the others. How many total handshakes?",
-          "thumb": "assets/math-theme.webp"
+          "summary": "Can you fill the empty boxes with numbers to make each row and column add up to 21?",
+          "text": "Can you fill the empty boxes with numbers to make each row and column add up to 21? Decode the answer using 0=space, 1=a, 2=b, 3=c, 4=d.",
+          "thumb": "assets/article-puzzle-21.webp"
         }
-      ],
-      "cover": "assets/cover-1-4.webp",
-      "date": "2026-12",
-      "id": "1.4",
-      "issueNumber": "1.4",
-      "month": "December",
-      "pdf": "issues/december-2026-issue-1-4.pdf",
-      "title": "December 2026",
-      "year": 2026
+      ]
     }
   ],
   "siteSubtitle": "Archive of the monthly student newsletter — Greenwood Secondary School",
